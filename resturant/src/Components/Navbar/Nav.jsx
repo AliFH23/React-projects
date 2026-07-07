@@ -1,13 +1,15 @@
+import "./Nav.css"
+
 function Nav() {
   return (
     <nav style={styles.nav}>
       <h2 style={styles.logo}>911</h2>
       <ul style={styles.links}>
-        <li>Home</li>
-        <li>Menu</li>
-        <li>About</li>
-        <li>Services</li>
-        <li>Contact</li>
+        <a href=""><li>Home</li></a>
+        <a><li>Menu</li></a>
+        <a><li>About</li></a>
+        <a><li>Services</li></a>
+        <a><li>Contact</li></a>
       </ul>
     </nav>
   );
