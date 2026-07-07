@@ -11,8 +11,9 @@ function App() {
 
   return (
     <>
+    <Nav/>
     <About/>
-    {/* <Test/> */}
+    <Test/> 
     </>
   );
 }
