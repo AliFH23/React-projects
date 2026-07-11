@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import {} from "./App.css"
+import "./App.css"
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
@@ -17,6 +17,7 @@ function App() {
     <About/>
     <Menu/>
     {/* <Test/> */}
+    <Test/> 
     </>
   );
 }
