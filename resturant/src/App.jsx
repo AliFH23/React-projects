@@ -1,23 +1,19 @@
 import { useState } from 'react'
 import "./App.css"
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import Nav from "./Components/Navbar/Nav"
-import Greeting from './Components/Greeting'
-import Test from './Components/Many test/Test'
-import About from './Components/About/About'
-import Menu from './Components/Menu/Menu';
+import Landing from './Pages/Landing/Landing'
+import Contact from './Pages/Contact/Contact'
+import {Routes , Route , BrowserRouter} from 'react-router-dom'
 function App() {
   
 
   return (
     <>
-    <Nav/>
-    <About/>
-    <Menu/>
-    {/* <Test/> */}
-    <Test/> 
+    {/* هيك بنعمل DIFINE لل routes */}
+      <Routes>
+        <Route path='/' element={<Landing/>}/>
+        <Route path='/about' element={<Landing/>}/>
+        <Route path='/contact' element={<Contact/>}/>
+      </Routes>
     </>
   );
 }
@@ -25,3 +21,9 @@ function App() {
 
 
 export default App;
+
+
+// hook => useHook => (react) usestate ,
+// (react-router) useNavigate, (react-router) useParams, 
+// (react-router) useLocation, (react-redux) useSelector, 
+// (react-redux) useDispatch
